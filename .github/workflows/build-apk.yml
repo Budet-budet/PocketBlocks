@@ -28,7 +28,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: run: unzip PocketBlocks.zip
+        run: unzip PocketBlocks.zip
 
       - name: Build APK
         working-directory: PocketBlocks_v1
