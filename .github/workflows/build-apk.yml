@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'PocketBlocks-Android-Source.zip'
+      - 'PocketBlocks.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -28,7 +28,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip PocketBlocks-Android-Source.zip
+        run: run: unzip PocketBlocks.zip
 
       - name: Build APK
         working-directory: PocketBlocks_v1
